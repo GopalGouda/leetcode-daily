@@ -1,8 +1,8 @@
 // ✅ Problem: Long Pressed Name
 // 🔗 Link: https://leetcode.com/problems/long-pressed-name/description/
 // 🗂 Topic: two_pointers
-// ⏱ Time Complexity: O()
-// 💾 Space Complexity: O()
+// ⏱ Time Complexity: O(N+M)
+// 💾 Space Complexity: O(1)
 // 🧠 Approach: 
 
 #include <iostream>
