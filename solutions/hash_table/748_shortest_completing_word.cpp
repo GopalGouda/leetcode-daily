@@ -10,9 +10,50 @@
 #include <algorithm>
 using namespace std;
 
+
 class Solution {
 public:
-    // Your code here
+    string shortestCompletingWord(string licensePlate, vector<string>& words) {
+
+        int required[26] = {0};
+
+        // Count required letters from licensePlate
+        for (char ch : licensePlate) {
+            if (isalpha(ch)) {
+                required[tolower(ch) - 'a']++;
+            }
+        }
+
+        string result = "";
+
+        // Check each word
+        for (string word : words) {
+
+            int count[26] = {0};
+
+            // Count frequency of letters in word
+            for (char ch : word) {
+                count[ch - 'a']++;
+            }
+
+            bool valid = true;
+
+            // Check if all required letters are present
+            for (int i = 0; i < 26; i++) {
+                if (count[i] < required[i]) {
+                    valid = false;
+                    break;
+                }
+            }
+
+            // Update shortest completing word
+            if (valid && (result.empty() || word.length() < result.length())) {
+                result = word;
+            }
+        }
+
+        return result;
+    }
 };
 
 int main() {
