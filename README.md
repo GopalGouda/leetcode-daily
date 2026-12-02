@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-500%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-501%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-02 | Shortest Completing Word | hash_table | C++ | [View](solutions/hash_table/748_shortest_completing_word.cpp) |
 | 2026-12-01 | Valid Boomerang | arrays | C++ | [View](solutions/arrays/1037_valid_boomerang.cpp) |
 | 2026-11-29 | Find Smallest Letter Greater Than Target | binary_search | C++ | [View](solutions/binary_search/744_find_smallest_letter_greater_than_target.cpp) |
 | 2026-11-28 | Long Pressed Name | two_pointers | C++ | [View](solutions/two_pointers/925_long_pressed_name.cpp) |
