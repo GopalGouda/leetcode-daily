@@ -29,7 +29,7 @@ Tracking my daily problem-solving journey in C++.
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
 | 2026-12-07 | Reformat Phone Number | string | C++ | [View](solutions/string/1694_reformat_phone_number.cpp) |
-| 2026-12-06 | Reverse Only Letters | two_pointer | C++ | [View](D:\GitHub\leetcode-daily\solutions\two_pointers\917_reverse_only_letters.cpp) |
+| 2026-12-06 | Reverse Only Letters | two_pointer | C++ | [View](solutions/two_pointers/917_reverse_only_letters.cpp) |
 | 2026-12-05 | Min Cost Climbing Stairs | dynamic_programming | C++ | [View](solutions/dynamic_programming/746_min_cost_climbing_stairs.cpp) |
 | 2026-12-02 | Shortest Completing Word | hash_table | C++ | [View](solutions/hash_table/748_shortest_completing_word.cpp) |
 | 2026-12-01 | Valid Boomerang | arrays | C++ | [View](solutions/arrays/1037_valid_boomerang.cpp) |
