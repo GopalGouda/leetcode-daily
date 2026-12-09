@@ -1,0 +1,60 @@
+// ✅ Problem: Baseball Game
+// 🔗 Link: https://leetcode.com/problems/baseball-game/description/
+// 🗂 Topic: stack
+// ⏱ Time Complexity: O(n)
+// 💾 Space Complexity: O(n)
+// 🧠 Approach: 
+
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+
+class Solution {
+public:
+    int calPoints(vector<string>& operations) {
+        stack<int> st;
+
+        for (string op : operations) {
+
+            if (op == "+") {
+                int last = st.top();
+                st.pop();
+
+                int secondLast = st.top();
+
+                st.push(last);
+                st.push(last + secondLast);
+            }
+
+            else if (op == "D") {
+                st.push(st.top() * 2);
+            }
+
+            else if (op == "C") {
+                st.pop();
+            }
+
+            else {
+                st.push(stoi(op));
+            }
+        }
+
+        int sum = 0;
+
+        while (!st.empty()) {
+            sum += st.top();
+            st.pop();
+        }
+
+        return sum;
+    }
+};
+
+
+int main() {
+    Solution sol;
+    // Test cases
+    return 0;
+}
