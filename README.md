@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-506%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-507%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-10 | Distance Between Bus Stops | array | C++ | [View](solutions/arrays/1184_distance_between_bus_stops.cpp) |
 | 2026-12-09 | Baseball Game | stack | C++ | [View](solutions/stack/862_baseball_game.cpp) |
 | 2026-12-08 | Duplicate Zeros | two_pointers | C++ | [View](solutions/two_pointers/1089_duplicate_zeros.cpp) |
 | 2026-12-07 | Reformat Phone Number | string | C++ | [View](solutions/string/1694_reformat_phone_number.cpp) |
