@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-508%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-509%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-12 | Largest Perimeter Triangle | arrays | C++ | [View](solutions/arrays/976_largest_perimeter_triangle.cpp) |
 | 2026-12-11 | Can Make Arithmetic Progression From Sequence | arrays | C++ | [View](solutions/arrays/1502_can_make_arithmetic_progression_from_sequence.cpp) |
 | 2026-12-10 | Distance Between Bus Stops | array | C++ | [View](solutions/arrays/1184_distance_between_bus_stops.cpp) |
 | 2026-12-09 | Baseball Game | stack | C++ | [View](solutions/stack/862_baseball_game.cpp) |
