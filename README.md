@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-511%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-512%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-15 | Positions of Large Groups | string | C++ | [View](solutions/string/830_positions_of_large_groups.cpp) |
 | 2026-12-14 | Day of the Week | maths | C++ | [View](solutions/maths/1185_day_of_the_week.cpp) |
 | 2026-12-13 | Count and Say | string | C++ | [View](solutions/string/038_count_and_say.cpp) |
 | 2026-12-12 | Largest Perimeter Triangle | arrays | C++ | [View](solutions/arrays/976_largest_perimeter_triangle.cpp) |
