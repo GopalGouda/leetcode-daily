@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-513%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-514%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-17 | Fair Candy Swap | binary_search | C++ | [View](solutions/binary_search/888_fair_candy_swap.cpp) |
 | 2026-12-16 | Occurrences After Bigram | string | C++ | [View](solutions/string/1078_occurrences_after_bigram.cpp) |
 | 2026-12-15 | Positions of Large Groups | string | C++ | [View](solutions/string/830_positions_of_large_groups.cpp) |
 | 2026-12-14 | Day of the Week | maths | C++ | [View](solutions/maths/1185_day_of_the_week.cpp) |
