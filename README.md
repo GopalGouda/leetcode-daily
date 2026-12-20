@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-516%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-517%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-20 | Minimum Subsequence in Non-Increasing Order | arrays | C++ | [View](solutions/arrays/1403_minimum_subsequence_in_non-increasing_order.cpp) |
 | 2026-12-19 | Consecutive Characters | string | C++ | [View](solutions/string/1446_consecutive_characters.cpp) |
 | 2026-12-18 | Most Common Word | hash_table | C++ | [View](solutions/hash_table/819_most_common_word.cpp) |
 | 2026-12-17 | Fair Candy Swap | binary_search | C++ | [View](solutions/binary_search/888_fair_candy_swap.cpp) |
