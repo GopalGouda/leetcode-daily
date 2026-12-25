@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-521%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-522%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-25 | Thousand Separator | string | C++ | [View](solutions/string/1556_thousand_separator.cpp) |
 | 2026-12-24 | Distribute Candies to People | maths | C++ | [View](solutions/maths/1103_distribute_candies_to_people.cpp) |
 | 2026-12-23 | Count Odd Numbers in an Interval Range | maths | C++ | [View](solutions/maths/1523_count_odd_numbers_in_an_interval_range.cpp) |
 | 2026-12-22 | Minimum Time Visiting All Points | maths | C++ | [View](solutions/maths/1266_minimum_time_visiting_all_points.cpp) |
