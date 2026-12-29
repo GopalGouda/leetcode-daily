@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-525%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-526%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2026-12-29 | Minimum Value to Get Positive Step by Step Sum | prefix_sum | C++ | [View](solutions/prefix_sum/1413_minimum_value_to_get_positive_step_by_step_sum.cpp) |
 | 2026-12-28 | Slowest Key | string | C++ | [View](solutions/string/1629_slowest_key.cpp) |
 | 2026-12-27 | Destination City | hash_table | C++ | [View](solutions/hash_table/1436_destination_city.cpp) |
 | 2026-12-26 | Maximum Number of Balls in a Box | hash_table | C++ | [View](solutions/hash_table/1742_maximum_number_of_balls_in_a_box.cpp) |
