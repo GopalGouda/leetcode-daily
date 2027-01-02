@@ -11,7 +11,7 @@
 📌 **Language:** C++  
 🚀 **Started:** 2025-07-01  
 🔗 **My LeetCode Profile:** [leetcode.com/u/GopalGouda](https://leetcode.com/u/GopalGouda)  
-![Progress](https://img.shields.io/badge/Completed-529%2F100-brightgreen)
+![Progress](https://img.shields.io/badge/Completed-530%2F100-brightgreen)
 
 ---
 
@@ -28,6 +28,7 @@ Tracking my daily problem-solving journey in C++.
 
 | Date       | Problem Name       | Topic       | Language | Solution                               |
 |------------|--------------------|-------------|----------|----------------------------------------|
+| 2027-01-02 | Capitalize the Title | string | C++ | [View](solutions/string/2129_capitalize_the_title.cpp) |
 | 2027-01-01 | Sort Even and Odd Indices Independently | sorting | C++ | [View](solutions/sorting/2164_sort_even_and_odd_indices_independently.cpp) |
 | 2026-12-31 | Kth Missing Positive Number | binary_search | C++ | [View](solutions/binary_search/1539_kth_missing_positive_number.cpp) |
 | 2026-12-30 | Verifying an Alien Dictionary | hash_table | C++ | [View](solutions/hash_table/953_verifying_an_alien_dictionary.cpp) |
